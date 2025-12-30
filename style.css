@@ -1,0 +1,55 @@
+h1{
+    color: rgb(217, 182, 242);
+}
+
+body{
+    margin: 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+
+#container{
+    text-align: center;
+}
+
+#clock{
+    font-size: 5em;
+    margin: 20px 0;
+    color: rgba(131, 135, 134, 0.944);
+}
+
+.theme-switcher button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 1em;
+  cursor: pointer; 
+  color: #20062fd2;
+}
+
+body.dark {
+  background-color: #1d171b;
+  color: #fff;
+  text-shadow: #d5d7da;
+}
+
+body.neon {
+  background-color: #4483da;
+  color: rgb(15, 31, 31);
+  
+}
+
+body.retro {
+  background-color: #1f1b1c;
+  color: #dedcdc;
+  text-shadow: #b97f94;
+  
+}
+
+body {
+  transition: background 0.5s, color 0.5s;
+      background-color: #1f1b1e;
+}
